@@ -1,0 +1,5 @@
+[package]
+name = "fixture-worker"
+version = "0.8.0"
+edition = "2021"
+rust-version = "1.85"

@@ -1,0 +1,4 @@
+[workspace]
+members = ["api", "worker"]
+default-members = ["api"]
+resolver = "2"

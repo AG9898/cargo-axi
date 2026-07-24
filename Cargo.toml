@@ -1,0 +1,26 @@
+[package]
+name = "cargo-axi"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+description = "Agent-native Rust workspace intelligence and validation"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/AG9898/cargo-axi"
+homepage = "https://github.com/AG9898/cargo-axi"
+documentation = "https://docs.rs/cargo-axi"
+keywords = ["cargo", "cli", "agents", "toon"]
+categories = ["command-line-utilities", "development-tools::cargo-plugins"]
+
+[dependencies]
+cargo_metadata = "0.23"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+toml_edit = "0.22"
+toon-format = { version = "0.5", default-features = false }
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3"

@@ -1,0 +1,30 @@
+[package]
+name = "fixture-feature-rich"
+version = "0.3.0"
+edition = "2021"
+rust-version = "1.85"
+
+[features]
+default = ["bundle"]
+feature_alpha_one = []
+feature_bravo_two = []
+feature_charlie_three = []
+feature_delta_four = []
+feature_echo_five = []
+feature_foxtrot_six = []
+feature_golf_seven = []
+feature_hotel_eight = []
+feature_india_nine = []
+feature_juliet_ten = []
+bundle = [
+  "feature_alpha_one",
+  "feature_bravo_two",
+  "feature_charlie_three",
+  "feature_delta_four",
+  "feature_echo_five",
+  "feature_foxtrot_six",
+  "feature_golf_seven",
+  "feature_hotel_eight",
+  "feature_india_nine",
+  "feature_juliet_ten",
+]
