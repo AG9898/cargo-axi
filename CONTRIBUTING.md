@@ -3,7 +3,7 @@
 Thanks for helping improve `cargo-axi`.
 
 By contributing, you agree that your contribution may be distributed under the
-[MIT License](LICENSE-MIT).
+[MIT License](LICENSE).
 
 ## Before changing code
 

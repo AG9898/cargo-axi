@@ -103,7 +103,7 @@ version, required local checks, and the v0.1 safety and output contract contribu
 
 ## License
 
-This project is licensed under [MIT](LICENSE-MIT).
+This project is licensed under [MIT](LICENSE).
 
 ## Release status
 
